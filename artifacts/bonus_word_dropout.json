@@ -1,0 +1,95 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_rec": 2.610308885574341,
+      "train_kl": 4.914127826690674,
+      "val_rec": 2.163449764251709,
+      "val_kl": 6.108552932739258
+    },
+    {
+      "epoch": 2,
+      "train_rec": 2.2342662811279297,
+      "train_kl": 7.924330234527588,
+      "val_rec": 1.987855315208435,
+      "val_kl": 10.00236701965332
+    },
+    {
+      "epoch": 3,
+      "train_rec": 2.126307249069214,
+      "train_kl": 10.942330360412598,
+      "val_rec": 1.9172996282577515,
+      "val_kl": 12.066340446472168
+    },
+    {
+      "epoch": 4,
+      "train_rec": 2.0672690868377686,
+      "train_kl": 12.4476318359375,
+      "val_rec": 1.8754723072052002,
+      "val_kl": 12.963820457458496
+    },
+    {
+      "epoch": 5,
+      "train_rec": 2.0338268280029297,
+      "train_kl": 13.006044387817383,
+      "val_rec": 1.852762222290039,
+      "val_kl": 13.372349739074707
+    },
+    {
+      "epoch": 6,
+      "train_rec": 2.011219024658203,
+      "train_kl": 13.318435668945312,
+      "val_rec": 1.836282730102539,
+      "val_kl": 13.293519020080566
+    }
+  ],
+  "delta_shift": 0.16335046291351318,
+  "permutations": {
+    "mean": 0.1790962815284729,
+    "std": 0.0012678473722189665,
+    "min": 0.1767616868019104,
+    "max": 0.1808197796344757,
+    "first8": 0.33579142242670057,
+    "last8": 0.1397196941077709,
+    "deltas": [
+      0.1799379140138626,
+      0.17887574434280396,
+      0.17986290156841278,
+      0.17893104255199432,
+      0.17918705940246582,
+      0.1808197796344757,
+      0.17956867814064026,
+      0.1767616868019104,
+      0.18021048605442047,
+      0.1776808351278305,
+      0.18045267462730408,
+      0.1803540587425232,
+      0.18042854964733124,
+      0.17886550724506378,
+      0.17695222795009613,
+      0.177244171500206,
+      0.1786125898361206,
+      0.17823417484760284,
+      0.17830364406108856,
+      0.18064206838607788
+    ]
+  },
+  "samples": {
+    "beta=0.1 own": [
+      "ieved as i?\n\nfor there indo'cries.\n\nesciablessou",
+      "rrow, neighband.\n\nclocy marciar, brops:\no my\nrad"
+    ],
+    "beta=0.1 other": [
+      "ieved as i?\n\nfor there indo'crienge,\ntoul croon ",
+      "rrow, neighbour as that my coarloury soul it\nyou"
+    ],
+    "beta=0.1 + drop own": [
+      "ieved as i?\n\nfor there i do'd the blet un now;\nw",
+      "rrow, neighbrushast\n'as must are bropse?\n\nmeghad"
+    ],
+    "beta=0.1 + drop other": [
+      "ieved as i?\n\nfor courn:\nnor crienge, your crirse",
+      "rrow, neighben hast\n'ay my coor, bripe:\no reverd"
+    ]
+  }
+}
